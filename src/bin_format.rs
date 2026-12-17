@@ -55,7 +55,7 @@ pub(crate) fn read<R: Read>(mut reader: R) -> Result<Vec<Transaction>, Error> {
                     Format::Bin,
                     Some(record),
                     format!("неизвестный код типа операции {value}; ожидается 0 или 1"),
-                ))
+                ));
             }
         };
         let amount = read_u64(&mut reader, Some(record), "суммы")?;

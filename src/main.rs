@@ -5,7 +5,7 @@ use std::io::{self, Write};
 use std::process::ExitCode;
 use std::str::FromStr;
 
-use ypbank_tools::{convert, Format};
+use ypbank_tools::{Format, convert};
 
 const USAGE: &str = "Использование:\n  converter --from <csv|text|bin> --to <csv|text|bin> [ФАЙЛ|-]\n\nЕсли ФАЙЛ не указан или равен -, данные читаются из stdin. Результат пишется в stdout.";
 

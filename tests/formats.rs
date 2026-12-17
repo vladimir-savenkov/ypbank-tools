@@ -2,8 +2,8 @@ use std::error::Error;
 use std::io::Cursor;
 
 use ypbank_tools::{
-    compare_transactions, convert, read_transactions, write_transactions, Difference, Format,
-    OperationKind, Transaction, TransactionField,
+    Difference, Format, OperationKind, Transaction, TransactionField, compare_transactions,
+    convert, read_transactions, write_transactions,
 };
 
 const CSV: &str =

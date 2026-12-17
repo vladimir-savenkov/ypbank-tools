@@ -16,7 +16,7 @@ mod format;
 mod model;
 mod text_format;
 
-pub use compare::{compare_transactions, Difference, TransactionField};
+pub use compare::{Difference, TransactionField, compare_transactions};
 pub use error::Error;
 pub use format::Format;
 pub use model::{OperationKind, Transaction};

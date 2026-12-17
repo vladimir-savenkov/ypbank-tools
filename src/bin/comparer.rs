@@ -4,7 +4,7 @@ use std::fs::File;
 use std::process::ExitCode;
 use std::str::FromStr;
 
-use ypbank_tools::{compare_transactions, read_transactions, Format};
+use ypbank_tools::{Format, compare_transactions, read_transactions};
 
 const USAGE: &str = "Использование:\n  comparer --left-format <csv|text|bin> --right-format <csv|text|bin> <ЛЕВЫЙ_ФАЙЛ> <ПРАВЫЙ_ФАЙЛ>\n\nКоды выхода: 0 — данные совпадают, 1 — найдено различие, 2 — ошибка запуска или парсинга.";
 
